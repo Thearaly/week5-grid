@@ -1,0 +1,164 @@
+* 
+{ box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+}
+body { 
+  background-color: #111; 
+  color: white; 
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 200px 1fr 250px;
+  height: 100vh;
+}
+
+.sidebar {
+  background-color: #1a1a1a;
+  padding: 20px;
+  padding-left: 50px;
+}
+.sidebar h2 { 
+  margin-bottom: 20px; 
+}
+.sidebar li { 
+  margin-bottom: 10px; cursor: pointer; 
+}
+
+.main {
+  background-color: #1f1e1e;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.top {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.album img {
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.info h1 { 
+  font-size: 32px; 
+}
+.info p { 
+  color: gray; 
+  margin-bottom: 10px; 
+}
+button {
+  background-color: #5b6bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.artists {
+  background-color: #222;
+  padding: 10px;
+  border-radius: 8px;
+}
+.artist-list {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.artist {
+  background-color: #333;
+  padding: 10px;
+  border-radius: 6px;
+  text-align: center;
+  flex: 1 1 100px;
+}
+.artist img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+.genres {
+  background-color: #222;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.genre-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+.genre-grid div {
+  background-color: #333;
+  text-align: center;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.player {
+  background-color: #1a1a1a;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+.player img {
+  width: 120px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+.controls button {
+  background-color: #5b6bff;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+}
+.sidebar li:hover {
+  color: #5b6bff;
+}
+.album img:hover {
+  transform: scale(1.05);
+}
+.artist:hover {
+  background-color: #444;
+  transform: scale(1.05);
+}
+button:hover {
+  background-color: #7785ff;
+}
+.genre-grid div:hover {
+  background-color: #5b6bff;
+}
+.player img:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    height: auto;
+  }
+}
